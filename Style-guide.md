@@ -9,8 +9,7 @@
 void f(int a, char c)
 {
     int i;
-    for (i = 0; i < a; i++)
-    {
+    for (i = 0; i < a; i++) {
         printf("%c\n", c);
     }
 }
