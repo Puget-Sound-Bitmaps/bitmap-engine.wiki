@@ -4,10 +4,11 @@ Think of this as a "reading list" for this project. It'd be helpful to include s
 - **VAL**: [Guzun](http://cs.pugetsound.edu/~dchiu/research/Papers/guzun-ICDE2014.pdf)
 ## Operating Systems
 - Silbershcatz et al. *Operating System Concepts*, 9th ed.
-This provides a good general description of the fundamental components of computer systems (processes, threads, locks, etc.) as well as Chap. 17 which has some details on Distributed Systems.
+This provides a good general description of the fundamental components of computer systems (processes, threads, locks, etc.)
 - CS475
 ## Distributed Systems
 ### General
 - Van Steen/Tanenbaum: Distributed Systems, 3rd ed.
+- Silberschatz, Chap. 17
 - DeCandia et al. [*Dynamo: Amazon’s Highly Available Key-value Store*](http://courses.cse.tamu.edu/caverlee/csce438/readings/dynamo-paper.pdf)
 ### Distributed hashing
