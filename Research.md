@@ -11,4 +11,6 @@ This provides a good general description of the fundamental components of comput
 - Van Steen/Tanenbaum: [*Distributed Systems*](https://www.distributed-systems.net/index.php/books/distributed-systems-3rd-edition-2017/), 3rd ed.
 - Silberschatz, Chap. 17
 - DeCandia et al. [*Dynamo: Amazon’s Highly Available Key-value Store*](http://courses.cse.tamu.edu/caverlee/csce438/readings/dynamo-paper.pdf)
-### Distributed hashing
+### Consistent hashing
+This is a simple algorithm used in many distributed systems such as Dynamo/Voldemort and Chord.
+- Karger et al. [*Web Caching with Consistent Hashing*](http://www8.org/w8-papers/2a-webserver/caching/paper2.html) (this is a watered-down version of their research paper on it)
