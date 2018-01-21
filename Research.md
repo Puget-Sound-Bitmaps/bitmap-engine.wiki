@@ -9,9 +9,12 @@ This provides a good general description of the fundamental components of comput
 ## Distributed Systems
 ### General
 - Van Steen/Tanenbaum: [*Distributed Systems*](https://www.distributed-systems.net/index.php/books/distributed-systems-3rd-edition-2017/), 3rd ed.
-- Tanenbaum, *Distributed Operating Systems*. This is a bit easier to approach book than VS/T, but is not freely obtained.
-- Silberschatz, Chap. 17
-- DeCandia et al. [*Dynamo: Amazon’s Highly Available Key-value Store*](http://courses.cse.tamu.edu/caverlee/csce438/readings/dynamo-paper.pdf)
+- Tanenbaum, *Distributed Operating Systems*. This is a bit easier to approach book than VS/T, but is not freely obtained.<br>
+This is a high-level and theoretical overview of distributed systems. Applicability is thus not immediately visible but still contains many essential notes and references. Should look to this in later stages of design once the basic concepts are well-understood.
+- Silberschatz, Chap. 17<br>
+Describes DS through the lens of OS, but also covers networking and gives an extended distributed filesystem example.
+- DeCandia et al. [*Dynamo: Amazon’s Highly Available Key-value Store*](http://courses.cse.tamu.edu/caverlee/csce438/readings/dynamo-paper.pdf) <br>
+This paper describes the architecture of Dynamo. It uses various tricks of the trade such as consistent hashing and Merkel trees to optimize its scalability and performance. A good concentrated look
 ### Consistent hashing
 This is a simple algorithm used in many distributed systems such as Dynamo/Voldemort and Chord.
 - Karger et al. [*Web Caching with Consistent Hashing*](http://www8.org/w8-papers/2a-webserver/caching/paper2.html) (this is a watered-down version of their research paper on it)
