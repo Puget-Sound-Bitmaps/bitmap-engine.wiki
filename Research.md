@@ -8,9 +8,9 @@ This provides a good general description of the fundamental components of comput
 - CS475
 ## Distributed Systems
 ### General
-- Van Steen/Tanenbaum: [*Distributed Systems*](https://www.distributed-systems.net/index.php/books/distributed-systems-3rd-edition-2017/), 3rd ed.
-- Tanenbaum, *Distributed Operating Systems*. This is a bit easier to approach book than VS/T, but is not freely obtained.<br>
+- Van Steen/Tanenbaum: [*Distributed Systems*](https://www.distributed-systems.net/index.php/books/distributed-systems-3rd-edition-2017/), 3rd ed.<br>
 This is a high-level and theoretical overview of distributed systems. Applicability is thus not immediately visible but still contains many essential notes and references. Should look to this in later stages of design once the basic concepts are well-understood.
+- Tanenbaum, *Distributed Operating Systems*.<br> This is a bit easier to approach book than VS/T, but is not freely obtained.
 - Silberschatz, Chap. 17<br>
 Describes DS through the lens of OS, but also covers networking and gives an extended distributed filesystem example.
 - DeCandia et al. [*Dynamo: Amazon’s Highly Available Key-value Store*](http://courses.cse.tamu.edu/caverlee/csce438/readings/dynamo-paper.pdf) <br>
