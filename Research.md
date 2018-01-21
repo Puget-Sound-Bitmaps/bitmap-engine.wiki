@@ -9,6 +9,7 @@ This provides a good general description of the fundamental components of comput
 ## Distributed Systems
 ### General
 - Van Steen/Tanenbaum: [*Distributed Systems*](https://www.distributed-systems.net/index.php/books/distributed-systems-3rd-edition-2017/), 3rd ed.
+- Tanenbaum, *Distributed Operating Systems*. This is a bit easier to approach book than VS/T, but is not freely obtained.
 - Silberschatz, Chap. 17
 - DeCandia et al. [*Dynamo: Amazon’s Highly Available Key-value Store*](http://courses.cse.tamu.edu/caverlee/csce438/readings/dynamo-paper.pdf)
 ### Consistent hashing
