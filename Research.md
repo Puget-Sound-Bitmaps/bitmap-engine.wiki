@@ -6,6 +6,8 @@ Think of this as a "reading list" for this project. It'd be helpful to include s
 - Silbershcatz et al. *Operating System Concepts*, 9th ed.
 This provides a good general description of the fundamental components of computer systems (processes, threads, locks, etc.)
 - CS475
+## Network Programming
+- [Socket programming in C on Linux – tutorial](http://www.binarytides.com/socket-programming-c-linux-tutorial)
 ## Distributed Systems
 ### General
 - Van Steen/Tanenbaum: [*Distributed Systems*](https://www.distributed-systems.net/index.php/books/distributed-systems-3rd-edition-2017/), 3rd ed.<br>
