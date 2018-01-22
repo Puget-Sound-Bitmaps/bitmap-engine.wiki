@@ -5,6 +5,8 @@ Think of this as a "reading list" for this project. It'd be helpful to include s
 ## Operating Systems
 - Silbershcatz et al. *Operating System Concepts*, 9th ed.
 This provides a good general description of the fundamental components of computer systems (processes, threads, locks, etc.)
+## Linux/Unix
+- Kerrisk, *The Linux Programming Interface*. A comprehensive description of what it says it's on that may just subsume other resources suggested here.
 - CS475
 ## Network Programming
 - [An Introductory 4.4BSD Interprocess Communication Tutorial](https://docs.freebsd.org/44doc/psd/20.ipctut/paper.pdf)
