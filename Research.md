@@ -7,6 +7,7 @@ Think of this as a "reading list" for this project. It'd be helpful to include s
 This provides a good general description of the fundamental components of computer systems (processes, threads, locks, etc.)
 - CS475
 ## Network Programming
+- [An Introductory 4.4BSD Interprocess Communication Tutorial](https://docs.freebsd.org/44doc/psd/20.ipctut/paper.pdf)
 - [Socket programming in C on Linux – tutorial](http://www.binarytides.com/socket-programming-c-linux-tutorial)
 ## Distributed Systems
 ### General
