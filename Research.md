@@ -23,3 +23,4 @@ This paper describes the architecture of Dynamo. It uses various tricks of the t
 ### Consistent hashing
 This is a simple algorithm used in many distributed systems such as Dynamo/Voldemort and Chord.
 - Karger et al. [*Web Caching with Consistent Hashing*](http://www8.org/w8-papers/2a-webserver/caching/paper2.html) (this is a watered-down version of their research paper on it)
+- [Tom White's blog post](http://www.tom-e-white.com/2007/11/consistent-hashing.html) provides a concise overview as well as a Java code sample
