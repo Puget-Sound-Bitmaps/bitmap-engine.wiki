@@ -11,6 +11,7 @@ This provides a good general description of the fundamental components of comput
 ## Network Programming
 - [An Introductory 4.4BSD Interprocess Communication Tutorial](https://docs.freebsd.org/44doc/psd/20.ipctut/paper.pdf)
 - [Socket programming in C on Linux – tutorial](http://www.binarytides.com/socket-programming-c-linux-tutorial)
+- Kerrisk, Chap. 56
 ## Distributed Systems
 ### General
 - Van Steen/Tanenbaum: [*Distributed Systems*](https://www.distributed-systems.net/index.php/books/distributed-systems-3rd-edition-2017/), 3rd ed.<br>
