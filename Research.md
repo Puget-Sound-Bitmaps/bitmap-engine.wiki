@@ -23,5 +23,7 @@ Describes DS through the lens of OS, but also covers networking and gives an ext
 This paper describes the architecture of Dynamo. It uses various tricks of the trade such as consistent hashing and Merkel trees to optimize its scalability and performance. A good concentrated look
 ### Consistent hashing
 This is a simple algorithm used in many distributed systems such as Dynamo/Voldemort and Chord.
-- Karger et al. [*Web Caching with Consistent Hashing*](http://www8.org/w8-papers/2a-webserver/caching/paper2.html) (this is a watered-down version of their research paper on it)
-- [Tom White's blog post](http://www.tom-e-white.com/2007/11/consistent-hashing.html) provides a concise overview as well as a Java code sample
+- Karger et al. [*Consistent hashing and random trees*](https://dl.acm.org/citation.cfm?id=258660) (this is the research paper)
+- Karger et al. [*Web Caching with Consistent Hashing*](http://www8.org/w8-papers/2a-webserver/caching/paper2.html) (this is a watered-down version of the research paper)
+- Tom White. [*Consistent Hashing*](http://www.tom-e-white.com/2007/11/consistent-hashing.html) (a blog post that provides a concise overview as well as a Java code sample)
+- Lamping and Veach. [*A Fast, Minimal Memory, Consistent Hash Algorithm*](https://arxiv.org/abs/1406.2294)
