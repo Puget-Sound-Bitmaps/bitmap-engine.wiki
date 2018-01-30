@@ -9,6 +9,7 @@ This provides a good general description of the fundamental components of comput
 ## Linux/Unix
 - Kerrisk, *The Linux Programming Interface*. A comprehensive description of what it says it's on that may just subsume other (programming, esp.) resources suggested here.
 ## Network/Interprocess Programming
+- [*Beej's Guide to Network Programming*](http://beej.us/guide/bgnet/) is very helpful for understand sockets and the C socket library.
 - [An Introductory 4.4BSD Interprocess Communication Tutorial](https://docs.freebsd.org/44doc/psd/20.ipctut/paper.pdf)
 - [Socket programming in C on Linux – tutorial](http://www.binarytides.com/socket-programming-c-linux-tutorial)
 - Kerrisk, Chap. 56
