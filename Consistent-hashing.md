@@ -3,7 +3,9 @@ The advantage of consistent hashing over conventional hashing is that on average
 ## Ring
 Ring is the classical CH algorithm introduced in Karger et al. It basically maps each machine (cache) to different points on a circle.
 ### Algorithm
-
+```
+For every cache_id...
+```
 ### Implementation
 Implemented by Sam.
 ## Jump
