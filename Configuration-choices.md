@@ -1,4 +1,4 @@
-# Distributed systems
+# Distributed system
 ## Consistent hashing
 Test both Ring and Jump, though for small systems there might be little difference.
 # Bitmap Engine
