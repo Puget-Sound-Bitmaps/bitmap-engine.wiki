@@ -14,7 +14,8 @@ This provides a good general description of the fundamental components of comput
 - [Socket programming in C on Linux – tutorial](http://www.binarytides.com/socket-programming-c-linux-tutorial)
 - Kerrisk, Chap. 56
 ### Remote Procedure Call
-[Oracle ONC+ Developer's Guide](https://docs.oracle.com/cd/E23824_01/html/821-1671/docinfo.html#scrolltoc)
+- (Start here) [Jeff Bezanson's RPC Tutorial](https://www.cprogramming.com/tutorial/rpc/remote_procedure_call_start.html)
+- [Oracle ONC+ Developer's Guide](https://docs.oracle.com/cd/E23824_01/html/821-1671/docinfo.html#scrolltoc)
 ## Distributed Systems
 ### General
 - Van Steen/Tanenbaum: [*Distributed Systems*](https://www.distributed-systems.net/index.php/books/distributed-systems-3rd-edition-2017/), 3rd ed.<br>
