@@ -56,7 +56,7 @@ function query(res):
 
 function handler_call(index, current_machine_vec):
     client := clnt_create(current_machine_vec.machine, ...)
-    result := handle_query_rpc([machine_vec_list, 0x0], client)
+    result := handle_query_rpc(machine_vec_list, 0x0, client)
     if timeout or result.failed_machine != NULL:
         lock(mutex_lock)
         failed_slaves += result
@@ -69,7 +69,7 @@ function handler_call(index, current_machine_vec):
 ```
 function handle_query_rpc(current_machine_vec, result, ...):
     while current_machine_vec.machine = this machine:
-        result |= current_machine_vec.vec
+        result |= get_vector(current_machine_vec.vec)
         current_machine_vec = current_machine_vec->next
     if current_machine_vec = NULL:
         return result in new query_return_value
@@ -86,7 +86,7 @@ A lot of the pseudocode above used Python-esque structures, but in C/RPC we need
 ```
 struct machine_vec_node {
     char *machine_addr;
-    vec_t vector;
+    vec_id_t vector_id;
     struct machine_vec_node *next;
 };
 
