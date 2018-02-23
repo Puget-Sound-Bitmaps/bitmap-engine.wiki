@@ -74,7 +74,8 @@ function handle_query_rpc(current_machine_vec, result, ...):
     if current_machine_vec = NULL:
         return result in new query_return_value
     /* otherwise, pass on to the next client */
-    client := clnt_create(current_machine_vec, ...)
+    result := compressUsingWAH_single_vector(result)
+    client := clnt_create(current_machine_vec, result, ...)
     result := handle_query_rpc([current_machine_vec, result], client)
     if timeout or result.failed_machine != NULL:
         return current_machine_vec.name in new query_return_value
