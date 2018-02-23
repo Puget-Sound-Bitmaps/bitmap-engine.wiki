@@ -42,10 +42,10 @@ mutex_lock
 
 function query(res):
     failed_slaves := []
-    num_handlers := len(res)
-    vector_array := word[num_handlers]
+    num_threads := len(res)
+    vector_array := word[num_threads]
     for list in res:
-        Spawn new thread of the handler_call function, passing global_vector_array index and res
+        Spawn new thread of the handler_call function, passing global_vector_array index and list
     Join all threads
     if any slaves failed: return failed_slaves
     v := 0xffffffffffffffff
