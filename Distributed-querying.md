@@ -54,8 +54,8 @@ function query(res):
     return v
 
 
-function handler_call(index, machine_vec_list):
-    client := clnt_create(machine_vec_list[0][0], ...)
+function handler_call(index, current_machine_vec):
+    client := clnt_create(current_machine_vec.machine, ...)
     result := handle_query_rpc([machine_vec_list, 0x0], client)
     if timeout or result.failed_machine != NULL:
         lock(mutex_lock)
@@ -67,7 +67,7 @@ function handler_call(index, machine_vec_list):
 ```
 ### `HANDLER`
 ```
-function handle_query_rpc([current_machine_vec, result], ...):
+function handle_query_rpc(current_machine_vec, result, ...):
     while current_machine_vec.machine = this machine:
         result |= current_machine_vec.vec
         current_machine_vec = current_machine_vec->next
