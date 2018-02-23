@@ -25,7 +25,9 @@ for r in R:
     res.append(sublist)
 ```
 where `consistent_hash` maps vector IDs to slave IP addresses. Since we handle the query one vector/machine at a time, by handling the query in machine order we're minimizing the number of RPCS that actually need to be made.
+
 2. In a random, round-robin, or bandwidth-considerate way, delegate a new `COORDINATOR` slave and pass it `res`.
+
 3. If the coordinator crashes, repeat 2 with a new `COORDINATOR`.
 
 ## Slave
