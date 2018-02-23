@@ -99,3 +99,5 @@ struct query_return_value {
     char *failed_machine;
 }
 ```
+## Newstyle RPC
+Since the handler call RPC takes more than 1 argument, be sure to run `rpcgen` with the `-N` flag.
