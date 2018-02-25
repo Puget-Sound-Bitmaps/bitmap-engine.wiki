@@ -7,14 +7,14 @@ P:vid
 ```
 while range queries are of the form
 ```
-R:R_1[&R_2[&...]]
+R:R_1[<op>R_2[<op>...]]
 ```
-where `R_i` is a range of vector IDs.
+where `R_i` is a range of vector IDs and `<op> ∈ {&, |}`. The DBMS will pre-process the query, passing the master process a pointer to 2-length arrays (upper and lower bounds of each range) and an array of op characters.
 ## Master
 ### Point queries
 Point queries are resolved with a single remote procedure call to the machine containing the vector id. The master process passes the result to the DBMS.
 ### Range queries
-1. Split query message based on `&`, obtaining the set `R = {R_1, R_2, ..., R_n}`. In Pythonese:
+1. Associate each vector id in the ranges with the machine they're on and sort. In Pythonese:
 ```
 res := []
 for r in R:
