@@ -40,7 +40,7 @@ failed_slaves
 vector_array
 mutex_lock
 
-function query(res):
+function query(res, op):
     failed_slaves := []
     num_threads := len(res)
     vector_array := word[num_threads]
@@ -50,7 +50,7 @@ function query(res):
     if any slaves failed: return failed_slaves
     v := 0xffffffffffffffff
     for v[i] in vector_array:
-        v &= v[i]
+        v = op[i](v, v[i])
     return v
 
 
